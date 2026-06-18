@@ -1,0 +1,37 @@
+{
+  "product_name": "IntelliTec",
+  "target_users": [
+    "Developers",
+    "IT Teams"
+  ],
+  "features": [
+    {
+      "name": "Automated Deployment",
+      "description": "Seamlessly deploy your application without manual intervention.",
+      "business_value": "Reduces deployment time and minimizes errors.",
+      "technical_value": "Uses Kubernetes APIs for automated deployment."
+    },
+    {
+      "name": "Code Analysis",
+      "description": "Detects code issues, security vulnerabilities, and performance optimization opportunities.",
+      "business_value": "Improves code quality, reduces bugs, and enhances overall system reliability.",
+      "technical_value": "Leverages static code analysis tools to identify potential issues."
+    }
+  ],
+  "demo_steps": [
+    {
+      "step": 1,
+      "title": "Connect IntellijTec",
+      "action": "Sign up for an account on IntelliTec's website.",
+      "expected_result": "You should see your dashboard with a prompt to connect a Git repository.",
+      "narration": "Hi everyone, welcome! The first step in getting started with IntelliTec is to sign up for an account. You can do this by going to our website and filling out the registration form. Once you've signed up, you'll be brought back here to your dashboard. Here, you can see a prompt asking you to connect a Git repository."
+    },
+    {
+      "step": 2,
+      "title": "Connect Code Repository",
+      "action": "Choose the desired repository from GitHub or another supported platform.",
+      "expected_result": "You should see your code files listed in the repository explorer.",
+      "narration": "Now, let's connect a code repository. You can choose any of our supported platforms like GitHub. Just click on this icon and you'll be able to browse through your code files."
+    }
+  ]
+}
